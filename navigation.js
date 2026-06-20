@@ -249,6 +249,7 @@
     update();
     window.addEventListener("scroll", update, { passive: true });
     window.addEventListener("resize", update);
+    document.addEventListener("verisprint:catalog-render", update);
   }
 
   function openDrawer(drawer, button) {
@@ -297,8 +298,10 @@
   }
 
   function pathFile(path) {
-    const file = (path || "").split("/").filter(Boolean).pop() || "index.html";
-    return file || "index.html";
+    const cleanPath = (path || "").split("#")[0].split("?")[0];
+    if (!cleanPath || cleanPath.endsWith("/")) return "index.html";
+    const file = cleanPath.split("/").filter(Boolean).pop() || "index.html";
+    return file.includes(".") ? file : "index.html";
   }
 
   function normalizeHref(href) {

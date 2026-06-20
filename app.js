@@ -855,6 +855,7 @@
       grid.innerHTML = variants.length ? variants.map(({ product, color }) => productCard(product, color)).join("") : `
         <div class="empty-state empty-state--wide"><strong>Brak wyników</strong><span>Zmień filtry, wyszukiwaną frazę albo zakres ceny.</span></div>
       `;
+      document.dispatchEvent(new CustomEvent("verisprint:catalog-render"));
 
       grid.querySelectorAll("[data-add-product]").forEach((button) => {
         button.addEventListener("click", () => {

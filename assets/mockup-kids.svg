@@ -1,0 +1,8 @@
+<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" fill="#F8F5F0"/>
+  <path d="M272 205L371 150H529L628 205L716 350L615 404L578 336V706C578 736 555 760 525 760H375C345 760 322 736 322 706V336L285 404L184 350L272 205Z" fill="#D8564A"/>
+  <path d="M371 150C382 191 410 214 450 214C490 214 518 191 529 150" stroke="#E98278" stroke-width="23" stroke-linecap="round"/>
+  <path d="M330 330V699C330 728 352 751 381 751H519C548 751 570 728 570 699V330" stroke="#C7483F" stroke-width="7" opacity=".45"/>
+  <image href="verisprint-logo-white.png" x="318" y="396" width="264" height="74" preserveAspectRatio="xMidYMid meet"/>
+  <ellipse cx="450" cy="800" rx="224" ry="20" fill="#DDD5C9"/>
+</svg>

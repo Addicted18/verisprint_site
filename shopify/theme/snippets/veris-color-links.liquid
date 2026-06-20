@@ -1,0 +1,34 @@
+{{ 'veris-theme.css' | asset_url | stylesheet_tag }}
+
+{% comment %}
+  Recommended metafields:
+  - product.metafields.veris.color_label: text, e.g. "Czarny"
+  - product.metafields.veris.color_hex: color, e.g. "#182533"
+  - product.metafields.veris.color_siblings: list.product_reference for the same model in other colors
+{% endcomment %}
+
+{% assign current_label = product.metafields.veris.color_label.value | default: product.title %}
+{% assign current_hex = product.metafields.veris.color_hex.value | default: '#182533' %}
+{% assign siblings = product.metafields.veris.color_siblings.value %}
+
+<div class="vp-section vp-product-fields" data-veris-color-links>
+  <p class="vp-eyebrow">Kolor produktu</p>
+  <div style="display:flex;flex-wrap:wrap;gap:8px">
+    <a class="vp-button" style="min-height:38px;padding:8px 12px;background:{{ current_hex }};color:#fff" href="{{ product.url }}" aria-current="page">
+      {{ current_label }}
+    </a>
+
+    {% if siblings != blank %}
+      {% for sibling in siblings %}
+        {% assign sibling_hex = sibling.metafields.veris.color_hex.value | default: '#dde3e6' %}
+        {% assign sibling_label = sibling.metafields.veris.color_label.value | default: sibling.title %}
+        <a class="vp-button" style="min-height:38px;padding:8px 12px;background:#fff;color:#1c242b;border-color:#dde3e6" href="{{ sibling.url }}">
+          <span style="width:14px;height:14px;border-radius:50%;background:{{ sibling_hex }};box-shadow:0 0 0 1px rgba(28,36,43,.2)"></span>
+          {{ sibling_label }}
+        </a>
+      {% endfor %}
+    {% else %}
+      <small style="display:block;width:100%;color:#65727d">Dodaj metafield `veris.color_siblings`, aby linkować pozostałe kolory tego modelu.</small>
+    {% endif %}
+  </div>
+</div>

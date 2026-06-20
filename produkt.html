@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produkt - Veris Print</title>
+  <meta name="description" content="Skonfiguruj odzież Veris Print: wybierz kolor, rozmiar, miejsce nadruku, ilość i prześlij plik do wyceny lub zamówienia.">
+  <meta property="og:title" content="Konfigurator produktu Veris Print">
+  <meta property="og:description" content="Wybierz kolor, rozmiar, miejsce nadruku, ilość i plik produkcyjny.">
+  <meta property="og:type" content="product">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <span><strong data-service-status>Sprawdzanie katalogu...</strong></span>
+      <span>Plik projektu możesz dołączyć przy konfiguracji produktu</span>
+      <span>Większe zamówienia przechodzą do wyceny przed płatnością</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="logo" href="index.html" aria-label="Veris Print - strona główna">
+        <img src="assets/verisprint-logo.png" alt="Veris Print">
+      </a>
+      <nav class="main-nav" aria-label="Nawigacja główna">
+        <a href="index.html#produkty">Sklep</a>
+        <a href="index.html#jak-dziala">Jak zamówić</a>
+        <a href="index.html#dla-firm">Dla firm</a>
+        <a href="dtf.html">DTF</a>
+        <a href="index.html#kontakt">Kontakt</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-link" href="checkout.html">Do kasy</a>
+        <button class="icon-btn" type="button" aria-label="Otwórz koszyk" data-cart-open>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.2 6h15l-1.7 9.3a2 2 0 0 1-2 1.7H9.1a2 2 0 0 1-2-1.6L5.2 3H2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main data-product-page data-product-id="basic-129">
+    <div class="page-hero">
+      <div class="container breadcrumbs">
+        <a href="index.html">Strona główna</a>
+        <span>/</span>
+        <a href="index.html#produkty">Produkty</a>
+        <span>/</span>
+        <strong data-product-title>Produkt</strong>
+      </div>
+    </div>
+
+    <div class="container product-detail">
+      <section class="product-gallery" aria-label="Podgląd produktu">
+        <div class="gallery-card">
+          <span class="badge" data-product-badge>Produkt</span>
+          <div class="live-preview">
+            <div class="garment-preview" data-preview-garment>
+              <div class="garment-preview__collar"></div>
+              <img class="garment-preview__logo" src="assets/verisprint-logo-white.png" alt="" data-preview-logo>
+              <img class="garment-preview__print" src="" alt="Podgląd przesłanego nadruku" data-print-preview hidden>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-thumbs">
+          <div><img src="assets/mockup-basic.svg" alt="" data-product-image></div>
+          <div><img src="assets/hero-branding.jpg" alt="Przykład nadruku Veris Print"></div>
+          <div><img src="assets/mockup-bag.svg" alt="Mockup torby z logo"></div>
+        </div>
+      </section>
+
+      <section class="product-info">
+        <p class="eyebrow" data-product-category>Produkt</p>
+        <h1 data-product-title>Produkt Veris Print</h1>
+        <p class="lead" data-product-description>Opis produktu.</p>
+        <div class="detail-meta">
+          <span data-product-meta>Warianty produktu</span>
+          <span id="quoteStatus" data-quote-status>Możliwa płatność po potwierdzeniu koszyka.</span>
+        </div>
+
+        <div class="price-panel">
+          <div>
+          <span>Cena jednostkowa</span>
+          <strong data-product-price>0 zł / szt.</strong>
+          </div>
+          <div>
+            <span>Razem</span>
+            <strong data-product-total>0 zł</strong>
+          </div>
+        </div>
+
+        <div class="option">
+          <h2>Kolor: <span data-selected-color></span></h2>
+          <div class="large-swatches" data-product-colors></div>
+        </div>
+
+        <div class="option">
+          <h2>Rozmiar: <span data-selected-size></span></h2>
+          <div class="size-list" data-product-sizes></div>
+        </div>
+
+        <div class="option">
+          <h2>Miejsce nadruku: <span data-selected-area></span></h2>
+          <div class="choice-chip-list" data-print-areas></div>
+        </div>
+
+        <div class="option">
+          <h2>Ilość</h2>
+          <div class="qty-control">
+            <button type="button" aria-label="Zmniejsz ilość" data-qty-minus>−</button>
+            <input type="number" min="1" value="1" data-product-qty aria-label="Liczba sztuk">
+            <button type="button" aria-label="Zwiększ ilość" data-qty-plus>+</button>
+          </div>
+        </div>
+
+        <div class="option">
+          <h2>Plik do nadruku</h2>
+          <label class="upload-box" data-upload-box>
+            <input type="file" data-upload-input hidden accept="image/*,.pdf,.svg,.ai,.eps">
+            <strong>Kliknij albo przeciągnij plik</strong>
+            <span data-upload-name>PNG, JPG, PDF, SVG, AI lub inny plik produkcyjny</span>
+          </label>
+        </div>
+
+        <div class="option">
+          <label for="printNotes">Uwagi do nadruku</label>
+          <textarea id="printNotes" data-product-notes placeholder="Np. nadruk na środku klatki, szerokość ok. 24 cm, kolorystyka zgodna z plikiem..."></textarea>
+        </div>
+
+        <div class="buy-row">
+          <button class="btn btn--dark btn--wide" type="button" data-add-configured>Dodaj konfigurację do koszyka</button>
+          <a class="btn btn--outline btn--wide" href="checkout.html">Przejdź do checkoutu</a>
+        </div>
+
+        <div class="delivery-notes">
+          <div><strong>Plik:</strong> projekt przypiszemy do wybranego produktu, koloru, rozmiaru i miejsca nadruku.</div>
+          <div><strong>Płatności:</strong> standardowe zamówienia mogą przejść do płatności, a zamówienia z plikiem lub uwagami trafiają do wyceny.</div>
+        </div>
+      </section>
+    </div>
+
+    <section class="section section--soft">
+      <div class="container product-tabs">
+        <article class="info-box">
+          <h2>Ceny progowe</h2>
+          <table class="price-table">
+            <thead><tr><th>Nakład</th><th>Cena</th></tr></thead>
+            <tbody data-price-table></tbody>
+          </table>
+        </article>
+        <article class="info-box">
+          <h2>Specyfikacja produktu</h2>
+          <p><strong>Gramatura:</strong> <span data-product-weight></span></p>
+          <p><strong>Skład:</strong> <span data-product-composition></span></p>
+          <p><strong>Pielęgnacja:</strong> <span data-product-care></span></p>
+        </article>
+        <article class="info-box">
+          <h2>Tabela rozmiarów</h2>
+          <table class="price-table">
+            <thead><tr><th>Rozmiar</th><th>Szerokość</th><th>Długość</th></tr></thead>
+            <tbody data-size-table></tbody>
+          </table>
+        </article>
+        <article class="info-box">
+          <h2>Jak przygotować plik?</h2>
+          <p>Najlepszy efekt daje grafika w wysokiej rozdzielczości, bez tła albo z tłem zgodnym z projektem. Plik zostanie zweryfikowany przed realną produkcją.</p>
+          <ul class="check-list" data-file-requirements></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Podobne produkty</p>
+            <h2>Sprawdź inne bazy pod nadruk</h2>
+          </div>
+        </div>
+        <div class="product-grid" data-related-grid></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <img src="assets/verisprint-logo-white.png" alt="Veris Print">
+        <p>Konfigurator odzieży z nadrukiem DTF dla zamówień indywidualnych i firmowych.</p>
+      </div>
+      <div class="footer-col"><h3>Sklep</h3><a href="index.html#produkty">Produkty</a><a href="checkout.html">Do kasy</a><a href="status.html">Status zamówienia</a></div>
+      <div class="footer-col"><h3>Informacje</h3><a href="informacje.html#o-nas">O nas</a><a href="informacje.html#dla-firm">Dla firm</a><a href="dtf.html">DTF</a></div>
+      <div class="footer-col"><h3>Pomoc</h3><a href="informacje.html#kontakt">Kontakt</a><a href="informacje.html#zwroty">Zwroty i reklamacje</a><a href="informacje.html#regulamin">Regulamin</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Veris Print</span><span>Konfigurator nadruku DTF</span><span>Strona stworzona przez <a href="https://dajerdesign.pl/" target="_blank" rel="noopener">Dajer Design</a></span></div>
+  </footer>
+</body>
+</html>

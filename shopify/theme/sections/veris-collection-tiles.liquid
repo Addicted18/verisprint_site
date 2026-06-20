@@ -1,0 +1,82 @@
+{{ 'veris-theme.css' | asset_url | stylesheet_tag }}
+
+<section class="vp-section vp-info-band" id="VerisCollections-{{ section.id }}">
+  <div class="vp-container">
+    <div class="vp-info-head">
+      <div>
+        {% if section.settings.eyebrow != blank %}
+          <p class="vp-eyebrow">{{ section.settings.eyebrow }}</p>
+        {% endif %}
+        <h2>{{ section.settings.heading }}</h2>
+      </div>
+      {% if section.settings.copy != blank %}
+        <p>{{ section.settings.copy }}</p>
+      {% endif %}
+    </div>
+
+    <div class="vp-collection-grid">
+      {% for block in section.blocks %}
+        {% assign collection = block.settings.collection %}
+        <a class="vp-card" href="{% if collection != blank %}{{ collection.url }}{% else %}{{ block.settings.link }}{% endif %}" {{ block.shopify_attributes }}>
+          <div class="vp-card__media">
+            {% if block.settings.image != blank %}
+              {{ block.settings.image | image_url: width: 900 | image_tag: loading: 'lazy', alt: block.settings.title }}
+            {% elsif collection != blank and collection.featured_image != blank %}
+              {{ collection.featured_image | image_url: width: 900 | image_tag: loading: 'lazy', alt: collection.title }}
+            {% else %}
+              <span aria-hidden="true"></span>
+            {% endif %}
+          </div>
+          <div class="vp-card__body">
+            <p class="vp-eyebrow">{{ block.settings.kicker }}</p>
+            <h3>{% if block.settings.title != blank %}{{ block.settings.title }}{% elsif collection != blank %}{{ collection.title }}{% else %}Kategoria{% endif %}</h3>
+            {% if block.settings.copy != blank %}
+              <p>{{ block.settings.copy }}</p>
+            {% elsif collection != blank and collection.description != blank %}
+              <p>{{ collection.description | strip_html | truncate: 120 }}</p>
+            {% endif %}
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Veris kafle kolekcji",
+  "tag": "section",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Etykieta", "default": "Kategorie" },
+    { "type": "text", "id": "heading", "label": "Nagłówek", "default": "Produkty gotowe do konfiguracji" },
+    { "type": "textarea", "id": "copy", "label": "Opis", "default": "Najważniejsze kategorie sklepu Veris Print z nadrukiem DTF." }
+  ],
+  "blocks": [
+    {
+      "type": "collection_tile",
+      "name": "Kafel kategorii",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Kolekcja Shopify" },
+        { "type": "image_picker", "id": "image", "label": "Obraz zastępczy" },
+        { "type": "url", "id": "link", "label": "Link zastępczy" },
+        { "type": "text", "id": "kicker", "label": "Mała etykieta", "default": "DTF" },
+        { "type": "text", "id": "title", "label": "Tytuł kafla" },
+        { "type": "textarea", "id": "copy", "label": "Opis kafla" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Veris kafle kolekcji",
+      "blocks": [
+        { "type": "collection_tile", "settings": { "title": "Koszulki", "copy": "Klasyczna baza pod nadruk DTF i krótkie serie." } },
+        { "type": "collection_tile", "settings": { "title": "Koszulki damskie", "copy": "Dopasowane kroje i kolory do kolekcji firmowych." } },
+        { "type": "collection_tile", "settings": { "title": "Polary", "copy": "Workwear dla ekip terenowych, obsługi i logistyki." } },
+        { "type": "collection_tile", "settings": { "title": "Bluzy z kapturem", "copy": "Duże pole nadruku i wyceny B2B." } },
+        { "type": "collection_tile", "settings": { "title": "Bluzy bez kaptura", "copy": "Prosty krój pod merch i odzież zespołową." } },
+        { "type": "collection_tile", "settings": { "title": "Czapki i fartuchy", "copy": "Akcesoria i odzież gastro z personalizacją." } }
+      ]
+    }
+  ]
+}
+{% endschema %}

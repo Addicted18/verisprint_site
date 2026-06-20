@@ -1,0 +1,18 @@
+{
+  "name": "verisprint-demo-shop",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Veris Print static storefront with lightweight Node backend MVP.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^2.2.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel admina - Veris Print</title>
+  <meta name="description" content="Panel admina Veris Print do obsługi zamówień, wycen i produktów.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <span><strong>Panel admina</strong></span>
+      <span>Domyślne hasło lokalne: verisprint-admin</span>
+      <span>Ustaw ADMIN_PASSWORD dla środowiska produkcyjnego</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="logo" href="index.html" aria-label="Veris Print - strona główna"><img src="assets/verisprint-logo.png" alt="Veris Print"></a>
+      <nav class="main-nav" aria-label="Nawigacja główna"><a href="index.html#produkty">Sklep</a><a href="checkout.html">Checkout</a><a href="status.html">Status</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero">
+      <div class="container checkout-hero">
+        <div>
+          <p class="eyebrow">Admin</p>
+          <h1>Obsługa zamówień i produktów</h1>
+          <p>Panel MVP pozwala przeglądać zamówienia, ustawiać cenę końcową, zmieniać status i edytować dane produktów jako JSON.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container admin-layout">
+        <form class="admin-login" id="loginForm">
+          <h2>Logowanie</h2>
+          <div class="field">
+            <label for="adminPassword">Hasło admina</label>
+            <input id="adminPassword" type="password" required autocomplete="current-password">
+          </div>
+          <button class="btn btn--dark" type="submit">Zaloguj</button>
+          <p id="loginMessage"></p>
+        </form>
+
+        <div class="admin-panel" id="adminPanel" hidden>
+          <div class="admin-toolbar">
+            <button class="btn btn--outline" type="button" data-admin-tab="orders">Zamówienia</button>
+            <button class="btn btn--outline" type="button" data-admin-tab="products">Produkty</button>
+            <button class="btn btn--dark" type="button" id="logoutButton">Wyloguj</button>
+          </div>
+
+          <section id="ordersTab">
+            <div class="section__head">
+              <div><p class="eyebrow">Zamówienia</p><h2>Lista z SQLite</h2></div>
+              <button class="btn btn--outline" type="button" id="refreshOrders">Odśwież</button>
+            </div>
+            <div id="ordersList" class="admin-list"></div>
+          </section>
+
+          <section id="productsTab" hidden>
+            <div class="section__head">
+              <div><p class="eyebrow">Produkty</p><h2>Katalog i grafiki</h2></div>
+              <button class="btn btn--outline" type="button" id="refreshProducts">Odśwież</button>
+            </div>
+            <form id="quickProductForm" class="admin-quick-product">
+              <div class="admin-quick-product__head">
+                <div>
+                  <p class="eyebrow">Szybkie dodanie</p>
+                  <h3>Nowy produkt bez pisania JSON</h3>
+                </div>
+                <button class="btn btn--outline" type="button" id="resetQuickProduct">Wyczyść</button>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="quickName">Nazwa produktu</label>
+                  <input id="quickName" type="text" placeholder="np. Koszulka Premium 170" required>
+                  <small>To pole jest wymagane.</small>
+                </div>
+                <div class="field">
+                  <label for="quickCategory">Kategoria</label>
+                  <select id="quickCategory" required>
+                    <option>Koszulki</option>
+                    <option>Koszulki damskie</option>
+                    <option>Polary</option>
+                    <option>Bluzy z kapturem</option>
+                    <option>Bluzy bez kaptura</option>
+                    <option>Czapki</option>
+                    <option>Fartuchy kuchenne</option>
+                    <option>Koszulki dziecięce</option>
+                    <option>Polo</option>
+                    <option>Torby</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="quickPrice">Cena od / szt.</label>
+                  <input id="quickPrice" type="number" min="1" value="49" required>
+                </div>
+                <div class="field">
+                  <label for="quickQuoteAt">Wycena od liczby sztuk</label>
+                  <input id="quickQuoteAt" type="number" min="1" value="80" required>
+                </div>
+                <div class="field">
+                  <label for="quickSizes">Rozmiary</label>
+                  <input id="quickSizes" type="text" value="XS, S, M, L, XL, XXL" required>
+                </div>
+                <div class="field">
+                  <label for="quickColors">Kolory</label>
+                  <input id="quickColors" type="text" value="czarny:#182533:white, biały:#f7f5ef:dark" required>
+                  <small>Format: nazwa:#HEX:logo, np. czarny:#182533:white</small>
+                </div>
+                <div class="field field--full">
+                  <label for="quickImage">Grafika produktu</label>
+                  <input id="quickImage" type="file" accept="image/*,.svg,.webp">
+                  <small>PNG, JPG, SVG lub WEBP. Bez pliku zostanie użyty mockup koszulki.</small>
+                </div>
+                <div class="field field--full">
+                  <label for="quickDescription">Opis</label>
+                  <textarea id="quickDescription" placeholder="Krótki opis produktu, zastosowanie i rekomendacje nadruku." required></textarea>
+                  <small>Opis trafi do karty produktu i Shopify CSV po eksporcie.</small>
+                </div>
+              </div>
+              <div class="admin-card__actions">
+                <span id="quickProductMessage"></span>
+                <button class="btn btn--dark" type="submit">Dodaj produkt</button>
+              </div>
+            </form>
+            <div class="admin-products">
+              <div id="productsList" class="admin-list"></div>
+              <form id="productForm" class="product-json-form">
+                <label for="productJson">Dane produktu</label>
+                <textarea id="productJson" spellcheck="false"></textarea>
+                <button class="btn btn--dark" type="submit">Zapisz produkt</button>
+              </form>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 Veris Print</span><span>Admin MVP</span><span>Strona stworzona przez <a href="https://dajerdesign.pl/" target="_blank" rel="noopener">Dajer Design</a></span></div></footer>
+  <script src="admin.js"></script>
+</body>
+</html>

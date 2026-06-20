@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Do kasy - Veris Print</title>
+  <meta name="description" content="Podsumuj koszyk Veris Print, podaj dane dostawy, wybierz preferowaną płatność i wyślij zamówienie lub zapytanie o wycenę.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <span><strong data-service-status>Sprawdzanie katalogu...</strong></span>
+      <span>Zamówienia z projektem potwierdzamy przed płatnością</span>
+      <span>BLIK, karta, przelewy online, Apple Pay i Google Pay</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="logo" href="index.html" aria-label="Veris Print - strona główna">
+        <img src="assets/verisprint-logo.png" alt="Veris Print">
+      </a>
+      <nav class="main-nav" aria-label="Nawigacja główna">
+        <a href="index.html#produkty">Sklep</a>
+        <a href="index.html#jak-dziala">Jak zamówić</a>
+        <a href="dtf.html">DTF</a>
+        <a href="informacje.html#dla-firm">Dla firm</a>
+        <a href="index.html#kontakt">Kontakt</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" aria-label="Otwórz koszyk" data-cart-open>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.2 6h15l-1.7 9.3a2 2 0 0 1-2 1.7H9.1a2 2 0 0 1-2-1.6L5.2 3H2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main data-checkout-page>
+    <section class="page-hero">
+      <div class="container checkout-hero">
+        <div>
+          <p class="eyebrow">Do kasy</p>
+          <h1>Zamówienie i wycena</h1>
+          <p>Wypełnij dane, wybierz dostawę i preferowaną metodę płatności. Po wysłaniu otrzymasz numer zamówienia do sprawdzania statusu.</p>
+        </div>
+        <a class="btn btn--outline" href="index.html#produkty">Wróć do produktów</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container checkout-layout">
+        <aside class="checkout-summary" aria-label="Podsumowanie koszyka">
+          <div class="panel-head">
+            <p class="eyebrow">Koszyk</p>
+            <h2>Podsumowanie</h2>
+          </div>
+          <div data-checkout-summary></div>
+        </aside>
+
+        <div>
+          <form class="checkout-form" data-checkout-form novalidate>
+            <section class="checkout-step">
+              <div class="step-number">01</div>
+              <div>
+                <h2>Dane klienta</h2>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="checkoutName">Imię i nazwisko</label>
+                    <input id="checkoutName" type="text" autocomplete="name" required>
+                    <small>To pole jest wymagane.</small>
+                  </div>
+                  <div class="field">
+                    <label for="checkoutEmail">E-mail</label>
+                    <input id="checkoutEmail" type="email" autocomplete="email" required>
+                    <small>Podaj poprawny adres e-mail.</small>
+                  </div>
+                  <div class="field">
+                    <label for="checkoutPhone">Telefon</label>
+                    <input id="checkoutPhone" type="tel" autocomplete="tel" required>
+                    <small>To pole jest wymagane.</small>
+                  </div>
+                  <div class="field">
+                    <label for="checkoutCompany">Firma / NIP</label>
+                    <input id="checkoutCompany" type="text" placeholder="Opcjonalnie">
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="checkout-step">
+              <div class="step-number">02</div>
+              <div>
+                <h2>Dostawa</h2>
+                <div class="choice-grid">
+                  <label class="choice-card">
+                    <input type="radio" name="delivery" value="Paczkomat InPost" checked>
+                    <strong>Paczkomat InPost</strong>
+                    <span>Odbiór w automacie, 16 zł</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="delivery" value="Kurier InPost">
+                    <strong>Kurier InPost</strong>
+                    <span>Dostawa kurierska, 18 zł</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="delivery" value="DHL">
+                    <strong>DHL</strong>
+                    <span>Kurier, 19 zł</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="delivery" value="DPD">
+                    <strong>DPD</strong>
+                    <span>Kurier, 18 zł</span>
+                  </label>
+                </div>
+                <div class="field field--full">
+                  <label for="checkoutAddress">Adres / uwagi do dostawy</label>
+                  <textarea id="checkoutAddress" required placeholder="Ulica, kod, miasto albo numer paczkomatu..."></textarea>
+                  <small>Podaj dane dostawy lub preferencje odbioru.</small>
+                </div>
+              </div>
+            </section>
+
+            <section class="checkout-step">
+              <div class="step-number">03</div>
+              <div>
+                <h2>Preferowana płatność</h2>
+                <div class="choice-grid payment-grid">
+                  <label class="choice-card">
+                    <input type="radio" name="payment" value="BLIK" checked>
+                    <strong>BLIK</strong>
+                    <span>Preferowana szybka płatność</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="payment" value="Karta">
+                    <strong>Karta</strong>
+                    <span>Visa / Mastercard</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="payment" value="Szybkie przelewy">
+                    <strong>Szybkie przelewy</strong>
+                    <span>Banki online</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="payment" value="Apple Pay">
+                    <strong>Apple Pay</strong>
+                    <span>Opcja UX bez integracji</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="payment" value="Google Pay">
+                    <strong>Google Pay</strong>
+                    <span>Opcja UX bez integracji</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="payment" value="Proforma">
+                    <strong>Proforma</strong>
+                    <span>Dla B2B i wyceny</span>
+                  </label>
+                </div>
+                <p class="checkout-hint" data-payment-copy>Płatność zostanie potwierdzona po weryfikacji zamówienia.</p>
+              </div>
+            </section>
+
+            <section class="checkout-step">
+              <div class="step-number">04</div>
+              <div>
+                <h2>Potwierdzenie</h2>
+                <div class="field field--full">
+                  <label for="checkoutNotes">Uwagi do całego zamówienia</label>
+                  <textarea id="checkoutNotes" placeholder="Np. termin realizacji, faktura, preferowany kontakt..."></textarea>
+                </div>
+                <label class="check check--terms">
+                  <input type="checkbox" required>
+                  Rozumiem, że płatność online nie jest jeszcze zintegrowana, a zamówienia z plikiem lub uwagami mogą wymagać wyceny.
+                </label>
+                <button class="btn btn--dark btn--wide" type="submit">Złóż zamówienie</button>
+              </div>
+            </section>
+          </form>
+
+          <div data-confirmation hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <img src="assets/verisprint-logo-white.png" alt="Veris Print">
+        <p>Koszyk, dostawa, preferowana płatność i wycena większych zamówień w jednym procesie.</p>
+      </div>
+      <div class="footer-col"><h3>Sklep</h3><a href="index.html#produkty">Produkty</a><a href="produkt.html?product=basic-129">Konfigurator</a><a href="status.html">Status zamówienia</a></div>
+      <div class="footer-col"><h3>Informacje</h3><a href="informacje.html#o-nas">O nas</a><a href="informacje.html#dla-firm">Dla firm</a><a href="dtf.html">DTF</a></div>
+      <div class="footer-col"><h3>Pomoc</h3><a href="informacje.html#kontakt">Kontakt</a><a href="informacje.html#zwroty">Zwroty i reklamacje</a><a href="informacje.html#regulamin">Regulamin</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Veris Print</span><span>Zamówienia i wyceny DTF</span><span>Strona stworzona przez <a href="https://dajerdesign.pl/" target="_blank" rel="noopener">Dajer Design</a></span></div>
+  </footer>
+</body>
+</html>

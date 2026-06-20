@@ -1,0 +1,41 @@
+{{ 'veris-theme.css' | asset_url | stylesheet_tag }}
+
+<div class="vp-section vp-product-fields" data-veris-product-fields>
+  <label>
+    Miejsce nadruku
+    <select name="properties[Miejsce nadruku]" required>
+      <option value="Przód">Przód</option>
+      <option value="Tył">Tył</option>
+      <option value="Serce">Serce</option>
+      <option value="Rękaw">Rękaw</option>
+      <option value="Do ustalenia">Do ustalenia</option>
+    </select>
+  </label>
+
+  <label>
+    Plik graficzny
+    <input type="file" name="properties[Plik graficzny]" accept="image/*,.pdf,.svg,.ai,.eps">
+    <small>PNG, JPG, PDF, SVG, AI lub EPS. Przy większych lub nietypowych projektach zamówienie wymaga potwierdzenia wyceny.</small>
+  </label>
+
+  <label>
+    Uwagi do nadruku
+    <textarea name="properties[Uwagi do nadruku]" rows="4" placeholder="Np. nadruk na środku klatki, szerokość ok. 24 cm, kolorystyka zgodna z plikiem."></textarea>
+  </label>
+
+  <label>
+    Termin lub dodatkowe wymagania
+    <input type="text" name="properties[Termin / wymagania]" placeholder="Opcjonalnie">
+  </label>
+
+  <input type="hidden" name="properties[Tryb zamówienia]" value="Standard lub wycena przed płatnością">
+  <small>Bez płatności za pobraniem. Dostępne metody docelowe: BLIK, karta, szybkie przelewy, Apple Pay i Google Pay.</small>
+</div>
+
+<script>
+  (() => {
+    const form = document.currentScript.closest("form");
+    if (!form) return;
+    form.setAttribute("enctype", "multipart/form-data");
+  })();
+</script>

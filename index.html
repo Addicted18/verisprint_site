@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veris Print - odzież z nadrukiem DTF dla firm i klientów</title>
+  <meta name="description" content="Koszulki, bluzy, polary, czapki i akcesoria z nadrukiem DTF. Skonfiguruj produkt, prześlij projekt i zamów online albo poproś o wycenę większego nakładu.">
+  <meta property="og:title" content="Veris Print - odzież z nadrukiem DTF">
+  <meta property="og:description" content="Odzież i akcesoria z nadrukiem DTF: konfigurator produktu, koszyk, progi cenowe i wycena zamówień firmowych.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero1.jpg">
+  <meta property="og:url" content="https://verisprint.pl/">
+  <link rel="canonical" href="https://verisprint.pl/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+  <script src="app.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Veris Print",
+      "url": "https://verisprint.pl/",
+      "logo": "assets/verisprint-logo.png",
+      "description": "Odzież z nadrukiem DTF, konfigurator produktów i wyceny firmowe."
+    }
+  </script>
+</head>
+<body>
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <span><strong data-service-status>Sprawdzanie katalogu...</strong></span>
+      <span>Darmowa dostawa od 1000 zł</span>
+      <span>BLIK, karta, szybkie przelewy, Apple Pay i Google Pay</span>
+      <span>Wycena przed płatnością dla większych lub niestandardowych zamówień</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="logo" href="index.html" aria-label="Veris Print - strona główna">
+        <img src="assets/verisprint-logo.png" alt="Veris Print">
+      </a>
+      <nav class="main-nav" aria-label="Nawigacja główna">
+        <a href="#produkty">Sklep</a>
+        <a href="#jak-dziala">Jak zamówić</a>
+        <a href="#dla-firm">Dla firm</a>
+        <a href="dtf.html">DTF</a>
+        <a href="#zaufanie">Dlaczego my</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-link" href="checkout.html">Do kasy</a>
+        <button class="icon-btn" type="button" aria-label="Otwórz koszyk" data-cart-open>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.2 6h15l-1.7 9.3a2 2 0 0 1-2 1.7H9.1a2 2 0 0 1-2-1.6L5.2 3H2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </button>
+      </div>
+    </div>
+    <div class="category-nav" aria-label="Kategorie produktów">
+      <div class="container category-nav__inner">
+        <span class="category-nav__label">Kategorie</span>
+        <div class="category-nav__list">
+          <a href="#produkty">Koszulki</a>
+          <a href="#produkty">Koszulki damskie</a>
+          <a href="#produkty">Polary</a>
+          <a href="#produkty">Bluzy z kapturem</a>
+          <a href="#produkty">Bluzy bez kaptura</a>
+          <a href="#produkty">Czapki</a>
+          <a href="#produkty">Fartuchy kuchenne</a>
+          <a href="#produkty">Koszulki dziecięce</a>
+          <a href="#produkty">Polo</a>
+          <a href="#produkty">Torby</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Veris Print" data-hero-carousel>
+      <div class="hero__media" aria-hidden="true" data-hero-media></div>
+      <a class="hero__click-target" href="#produkty" aria-label="Przejdź do wyróżnionej oferty" data-hero-link tabindex="-1"></a>
+      <div class="container hero__content">
+        <div class="hero__copy">
+          <p class="eyebrow" data-hero-eyebrow>Veris Print / nadruk DTF</p>
+          <h1 data-hero-title>Odzież z nadrukiem DTF dla firm, eventów i marek</h1>
+          <p data-hero-copy>Wybierz produkt, kolor, rozmiar i miejsce nadruku. Prześlij projekt od razu przy konfiguracji albo poproś o wycenę większego nakładu przed płatnością.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#produkty" data-hero-primary>Zobacz produkty</a>
+            <a class="btn btn--light" href="produkt.html?product=basic-129" data-hero-secondary>Skonfiguruj koszulkę</a>
+          </div>
+          <div class="hero-slider-shell" aria-label="Sterowanie sliderem">
+            <div class="hero-slider" role="tablist" aria-label="Wyróżnione oferty" data-hero-dots></div>
+            <div class="hero-slider-controls">
+              <button class="hero-arrow" type="button" aria-label="Poprzedni slajd" data-hero-prev>&lt;</button>
+              <button class="hero-pause" type="button" aria-label="Wstrzymaj slider" aria-pressed="false" data-hero-toggle>Pauza</button>
+              <button class="hero-arrow" type="button" aria-label="Następny slajd" data-hero-next>&gt;</button>
+              <span class="hero-counter" data-hero-counter>01 / 03</span>
+            </div>
+          </div>
+          <div class="hero-progress" aria-hidden="true"><span data-hero-progress></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" id="zaufanie" aria-label="Korzyści">
+      <div class="container trust-grid">
+        <article class="trust-item">
+          <span class="trust-icon">01</span>
+          <div><strong>Plik przy produkcie</strong><small>Projekt, uwagi i wariant trafiają do jednej pozycji koszyka.</small></div>
+        </article>
+        <article class="trust-item">
+          <span class="trust-icon">02</span>
+          <div><strong>Zamawianie bez ryzyka</strong><small>Większe lub nietypowe realizacje potwierdzamy przed płatnością.</small></div>
+        </article>
+        <article class="trust-item">
+          <span class="trust-icon">03</span>
+          <div><strong>Cena zależna od nakładu</strong><small>Progi cenowe aktualizują się po zmianie ilości.</small></div>
+        </article>
+        <article class="trust-item">
+          <span class="trust-icon">04</span>
+          <div><strong>Kontrola projektu</strong><small>Plik i miejsce nadruku trafiają do weryfikacji przed produkcją.</small></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="produkty">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Katalog</p>
+            <h2>Produkty gotowe do personalizacji</h2>
+          </div>
+          <p>Wybierz bazę, kolor i rozmiar, a następnie przejdź do konfiguratora nadruku albo dodaj produkt bezpośrednio do koszyka.</p>
+        </div>
+
+        <div class="catalog-layout">
+          <aside class="filters" aria-label="Filtry produktów">
+            <div class="filters__head">
+              <h3>Filtry</h3>
+              <span data-active-filter-count>Wszystkie</span>
+            </div>
+            <div class="filter-group">
+              <h4>Kategoria</h4>
+              <label class="check"><input type="checkbox" value="Koszulki" data-filter-category checked> Koszulki</label>
+              <label class="check"><input type="checkbox" value="Koszulki damskie" data-filter-category checked> Koszulki damskie</label>
+              <label class="check"><input type="checkbox" value="Polary" data-filter-category checked> Polary</label>
+              <label class="check"><input type="checkbox" value="Bluzy z kapturem" data-filter-category checked> Bluzy z kapturem</label>
+              <label class="check"><input type="checkbox" value="Bluzy bez kaptura" data-filter-category checked> Bluzy bez kaptura</label>
+              <label class="check"><input type="checkbox" value="Czapki" data-filter-category checked> Czapki</label>
+              <label class="check"><input type="checkbox" value="Fartuchy kuchenne" data-filter-category checked> Fartuchy kuchenne</label>
+              <label class="check"><input type="checkbox" value="Koszulki dziecięce" data-filter-category checked> Koszulki dziecięce</label>
+              <label class="check"><input type="checkbox" value="Polo" data-filter-category checked> Polo</label>
+              <label class="check"><input type="checkbox" value="Torby" data-filter-category checked> Torby</label>
+            </div>
+            <div class="filter-group">
+              <h4>Kolor</h4>
+              <div class="color-list">
+                <button class="color-dot" type="button" style="--swatch:#182533" data-filter-color="czarny" aria-label="Czarny"></button>
+                <button class="color-dot" type="button" style="--swatch:#f7f5ef" data-filter-color="biały" aria-label="Biały"></button>
+                <button class="color-dot" type="button" style="--swatch:#173d61" data-filter-color="granatowy" aria-label="Granatowy"></button>
+                <button class="color-dot" type="button" style="--swatch:#d8564a" data-filter-color="koralowy" aria-label="Koralowy"></button>
+                <button class="color-dot" type="button" style="--swatch:#2b3238" data-filter-color="grafit" aria-label="Grafit"></button>
+                <button class="color-dot" type="button" style="--swatch:#c8b38d" data-filter-color="beżowy" aria-label="Beżowy"></button>
+                <button class="color-dot" type="button" style="--swatch:#e6d8c1" data-filter-color="naturalny" aria-label="Naturalny"></button>
+              </div>
+            </div>
+            <div class="filter-group">
+              <h4>Cena za sztukę</h4>
+              <div class="price-range">
+                <label><span>Od</span><input type="number" min="0" placeholder="0" data-price-filter="min"></label>
+                <label><span>Do</span><input type="number" min="0" placeholder="150" data-price-filter="max"></label>
+              </div>
+            </div>
+          </aside>
+
+          <div class="catalog-main">
+            <div class="catalog-toolbar">
+              <div class="catalog-status">
+                <p data-catalog-count>Ładowanie produktów...</p>
+                <div class="active-filters" data-active-filters aria-live="polite"></div>
+              </div>
+              <div class="catalog-controls">
+                <label class="catalog-search">
+                  <span>Szukaj</span>
+                  <input type="search" placeholder="np. bluza, polo, torba" data-search>
+                </label>
+                <label>
+                  <span>Sortowanie</span>
+                  <select data-sort>
+                    <option value="recommended">Polecane</option>
+                    <option value="price-asc">Cena rosnąco</option>
+                    <option value="price-desc">Cena malejąco</option>
+                    <option value="name">Nazwa A-Z</option>
+                  </select>
+                </label>
+                <button class="btn btn--outline" type="button" data-clear-filters>Wyczyść</button>
+              </div>
+            </div>
+            <div class="product-grid" data-catalog-grid></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--interactive" id="jak-dziala">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <div>
+            <p class="eyebrow">Proces</p>
+            <h2>Od konfiguracji do potwierdzenia</h2>
+          </div>
+          <p>Proces prowadzi od wyboru produktu przez parametry nadruku po koszyk, dane dostawy i potwierdzenie zamówienia.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-step" data-reveal>
+            <span>01</span>
+            <h3>Wybór produktu</h3>
+            <p>Klient wybiera bazę, kolor, rozmiar i liczbę sztuk.</p>
+            <button class="process-step__toggle" type="button" aria-expanded="false">Co sprawdzić?</button>
+            <div class="process-step__detail" hidden>Najpierw warto porównać gramaturę, krój i dostępne kolory. Dzięki temu projekt trafia na właściwą bazę.</div>
+          </article>
+          <article class="process-step" data-reveal>
+            <span>02</span>
+            <h3>Plik i uwagi</h3>
+            <p>Projekt oraz informacje o nadruku są przypisane do konkretnego wariantu.</p>
+            <button class="process-step__toggle" type="button" aria-expanded="false">Co dodać?</button>
+            <div class="process-step__detail" hidden>Najbardziej pomaga plik wektorowy lub PNG 300 DPI, miejsce nadruku i informacja o oczekiwanej szerokości grafiki.</div>
+          </article>
+          <article class="process-step" data-reveal>
+            <span>03</span>
+            <h3>Koszyk</h3>
+            <p>Pozycje przeliczają progi cenowe i jasno oznaczają potrzebę wyceny.</p>
+            <button class="process-step__toggle" type="button" aria-expanded="false">Co widać?</button>
+            <div class="process-step__detail" hidden>W koszyku zostaje komplet: produkt, kolor, rozmiar, liczba sztuk, miejsce nadruku, plik i uwagi.</div>
+          </article>
+          <article class="process-step" data-reveal>
+            <span>04</span>
+            <h3>Potwierdzenie</h3>
+            <p>Po wysłaniu zamówienia klient otrzymuje numer do sprawdzania statusu.</p>
+            <button class="process-step__toggle" type="button" aria-expanded="false">Co dalej?</button>
+            <div class="process-step__detail" hidden>Przy niestandardowych pracach obsługa potwierdza cenę, termin i przygotowanie pliku przed produkcją.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="dla-firm">
+      <div class="container business-band">
+        <div data-reveal>
+          <p class="eyebrow">Oferta B2B</p>
+          <h2>Większe nakłady bez zgadywania ceny</h2>
+          <p>Jeśli klient dodaje plik, opis nadruku lub większą liczbę sztuk, koszyk automatycznie komunikuje potrzebę potwierdzenia projektu i ceny przed płatnością.</p>
+          <div class="business-path" aria-label="Ścieżka wyceny firmowej">
+            <span>Zapytanie</span>
+            <span>Weryfikacja pliku</span>
+            <span>Cena i termin</span>
+          </div>
+          <a class="btn btn--primary" href="produkt.html?product=polo-firmowe">Skonfiguruj produkt firmowy</a>
+        </div>
+        <div class="business-stats" data-reveal>
+          <div><strong data-counter="50" data-counter-suffix="+">50+</strong><span>typowy próg wyceny</span></div>
+          <div><strong data-counter="1000" data-counter-suffix=" zł">1000 zł</strong><span>darmowa dostawa</span></div>
+          <div><strong data-counter="6">6</strong><span>preferowanych metod płatności</span></div>
+          <div><strong>DTF</strong><span>pełnokolorowe nadruki</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container editorial-grid" data-reveal>
+        <div class="editorial-image">
+          <img src="assets/hero-branding.jpg" alt="Bluza Veris Print z nadrukiem">
+          <div class="editorial-badge">
+            <strong>Projekt + wariant</strong>
+            <span>w jednej pozycji koszyka</span>
+          </div>
+        </div>
+        <div class="editorial-copy">
+          <p class="eyebrow">Wiarygodność</p>
+          <h2>Klient od razu widzi, co zamawia</h2>
+          <p>Warianty produktu, progi cenowe, miejsca nadruku, koszyk i tryb wyceny są widoczne przed wysłaniem zamówienia. To ogranicza nieporozumienia przy realizacjach firmowych i personalizowanych.</p>
+          <ul class="check-list">
+            <li>czytelne rozróżnienie zakupu standardowego i wyceny,</li>
+            <li>spójne mockupy oraz zdjęcia realizacji,</li>
+            <li>projekty i uwagi przypisane do właściwego produktu.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="realizacje">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <div>
+            <p class="eyebrow">Realizacje</p>
+            <h2>Przykłady produktów z nadrukiem</h2>
+          </div>
+          <p>Zdjęcia pomagają szybciej ocenić styl nadruku, rodzaj produktu i kierunek realizacji przed wysłaniem zapytania.</p>
+        </div>
+        <div class="realization-grid">
+          <article class="realization-card" data-reveal>
+            <img src="assets/adult-shirts.jpg" alt="Koszulki z nadrukiem dla dorosłych">
+            <div class="realization-card__body">
+              <span>Krótkie serie</span>
+              <h3>Koszulki eventowe</h3>
+              <p>Krótka seria na wydarzenie, akcję promocyjną lub wewnętrzny zespół.</p>
+              <a href="produkt.html?product=basic-129">Skonfiguruj podobne</a>
+            </div>
+          </article>
+          <article class="realization-card" data-reveal>
+            <img src="assets/kids-shirts.jpg" alt="Kolorowe koszulki dziecięce z nadrukiem">
+            <div class="realization-card__body">
+              <span>Grupy i szkoły</span>
+              <h3>Koszulki dziecięce</h3>
+              <p>Personalizowane warianty dla grup, klubów, szkół i prezentów.</p>
+              <a href="produkt.html?product=kids-138">Zobacz bazę kids</a>
+            </div>
+          </article>
+          <article class="realization-card" data-reveal>
+            <img src="assets/cotton-bag.jpg" alt="Torba bawełniana z nadrukiem">
+            <div class="realization-card__body">
+              <span>Merch i pakiety</span>
+              <h3>Akcesoria promocyjne</h3>
+              <p>Torby i dodatki jako nośniki marki do kampanii, pakietów i sprzedaży.</p>
+              <a href="produkt.html?product=cotton-bag">Zobacz torby</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="faq">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <div>
+            <p class="eyebrow">FAQ i zasady</p>
+            <h2>Najważniejsze informacje przed zamówieniem</h2>
+          </div>
+          <p>Krótka, konkretna sekcja zmniejsza liczbę pytań przed zakupem i wzmacnia zaufanie do procesu.</p>
+        </div>
+        <div class="faq-grid" data-faq-accordion>
+          <article class="faq-item is-open" data-reveal>
+            <button class="faq-item__summary" id="faq-button-quote" type="button" aria-expanded="true" aria-controls="faq-panel-quote">Kiedy zamówienie wymaga wyceny?</button>
+            <div class="faq-item__panel" id="faq-panel-quote" role="region" aria-labelledby="faq-button-quote" aria-hidden="false">
+              <div class="faq-item__panel-inner">
+                <p>Gdy klient dodaje plik, wpisuje uwagi albo przekracza próg B2B dla produktu. Obsługa potwierdza wtedy projekt, cenę i termin.</p>
+              </div>
+            </div>
+          </article>
+          <article class="faq-item" data-reveal>
+            <button class="faq-item__summary" id="faq-button-files" type="button" aria-expanded="false" aria-controls="faq-panel-files">Jak przygotować plik?</button>
+            <div class="faq-item__panel" id="faq-panel-files" role="region" aria-labelledby="faq-button-files" aria-hidden="true">
+              <div class="faq-item__panel-inner">
+                <p>Najlepiej użyć PNG, PDF, SVG, AI lub EPS. Bitmapy powinny mieć minimum 300 DPI, a logotypy najlepiej przesłać jako wektory.</p>
+              </div>
+            </div>
+          </article>
+          <article class="faq-item" data-reveal>
+            <button class="faq-item__summary" id="faq-button-returns" type="button" aria-expanded="false" aria-controls="faq-panel-returns">Zwroty i reklamacje</button>
+            <div class="faq-item__panel" id="faq-panel-returns" role="region" aria-labelledby="faq-button-returns" aria-hidden="true">
+              <div class="faq-item__panel-inner">
+                <p>Produkty personalizowane wymagają indywidualnej weryfikacji. Reklamacje dotyczące błędu produkcyjnego obsługiwane są przez formularz kontaktowy.</p>
+              </div>
+            </div>
+          </article>
+          <article class="faq-item" data-reveal>
+            <button class="faq-item__summary" id="faq-button-payment" type="button" aria-expanded="false" aria-controls="faq-panel-payment">Płatności</button>
+            <div class="faq-item__panel" id="faq-panel-payment" role="region" aria-labelledby="faq-button-payment" aria-hidden="true">
+              <div class="faq-item__panel-inner">
+                <p>Dla zamówień wymagających wyceny sprawdzi się proforma lub ręczne potwierdzenie płatności. Standardowe zakupy mogą korzystać z BLIK, karty, szybkich przelewów, Apple Pay i Google Pay.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="kontakt">
+      <div class="container">
+        <div class="form-card" data-reveal>
+          <div class="form-intro">
+            <p class="eyebrow">Kontakt i wycena</p>
+            <h2>Zapytanie bez ryzyka utraty danych</h2>
+            <p>Opisz produkt, nakład, termin i załącz projekt. Wrócimy z potwierdzeniem możliwości realizacji oraz orientacyjną ceną.</p>
+            <div class="contact-prompts" aria-label="Szybkie tematy zapytania">
+              <button type="button" data-contact-prompt="Potrzebuję wyceny koszulek firmowych z logo na piersi. Nakład: ok. 50 sztuk. Termin: do ustalenia.">Koszulki firmowe</button>
+              <button type="button" data-contact-prompt="Szukam odzieży na event. Potrzebuję koszulek lub bluz z nadrukiem, najlepiej z krótkim terminem realizacji.">Event</button>
+              <button type="button" data-contact-prompt="Chcę przygotować pakiet promocyjny: torby, koszulki lub akcesoria z nadrukiem. Proszę o propozycję produktów.">Pakiet promo</button>
+            </div>
+          </div>
+          <form class="form-area" data-contact-form novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Imię i nazwisko</label>
+                <input id="name" type="text" placeholder="Jan Kowalski" required>
+                <small>To pole jest wymagane.</small>
+              </div>
+              <div class="field">
+                <label for="email">E-mail</label>
+                <input id="email" type="email" placeholder="kontakt@firma.pl" required>
+                <small>Podaj poprawny adres e-mail.</small>
+              </div>
+              <div class="field">
+                <label for="phone">Telefon</label>
+                <input id="phone" type="tel" placeholder="+48 600 000 000">
+              </div>
+              <div class="field">
+                <label for="company">Firma</label>
+                <input id="company" type="text" placeholder="Nazwa firmy lub organizacji">
+              </div>
+              <div class="field">
+                <label for="type">Rodzaj zgłoszenia</label>
+                <select id="type" required>
+                  <option value="">Wybierz temat</option>
+                  <option>Wycena dla firmy</option>
+                  <option>Pytanie o zamówienie</option>
+                  <option>Reklamacja produktu</option>
+                </select>
+                <small>Wybierz typ zgłoszenia.</small>
+              </div>
+              <div class="field">
+                <label for="budget">Planowany nakład</label>
+                <input id="budget" type="text" placeholder="np. 40 koszulek i 10 bluz">
+              </div>
+              <div class="field">
+                <label for="deadline">Termin realizacji</label>
+                <input id="deadline" type="text" placeholder="np. do 20 lipca">
+              </div>
+              <div class="field">
+                <label for="contactFile">Plik projektu</label>
+                <input id="contactFile" type="file" accept="image/*,.pdf,.svg,.ai,.eps">
+              </div>
+              <div class="field field--full">
+                <label for="message">Opis</label>
+                <textarea id="message" placeholder="Opisz produkt, liczbę sztuk, termin i miejsce nadruku..." required></textarea>
+                <small>Dodaj krótki opis zapytania.</small>
+              </div>
+              <label class="check check--terms field--full">
+                <input type="checkbox" required>
+                Akceptuję kontakt w sprawie wyceny i przetwarzanie danych podanych w formularzu.
+              </label>
+              <div class="field field--full">
+                <button class="btn btn--dark" type="submit">Wyślij zapytanie</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <img src="assets/verisprint-logo-white.png" alt="Veris Print">
+        <p>Odzież i akcesoria z nadrukiem DTF dla firm, wydarzeń, zespołów i krótkich serii personalizowanych.</p>
+      </div>
+      <div class="footer-col"><h3>Sklep</h3><a href="#produkty">Produkty</a><a href="produkt.html?product=basic-129">Konfigurator</a><a href="checkout.html">Do kasy</a></div>
+      <div class="footer-col"><h3>Informacje</h3><a href="informacje.html#o-nas">O nas</a><a href="informacje.html#dla-firm">Dla firm</a><a href="dtf.html">DTF i przygotowanie plików</a><a href="#faq">FAQ</a></div>
+      <div class="footer-col"><h3>Pomoc</h3><a href="informacje.html#kontakt">Kontakt</a><a href="informacje.html#zwroty">Zwroty i reklamacje</a><a href="informacje.html#regulamin">Regulamin sklepu</a><a href="informacje.html#prywatnosc">Polityka prywatności / RODO</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Veris Print</span><span>Odzież z nadrukiem DTF</span><span>Strona stworzona przez <a href="https://dajerdesign.pl/" target="_blank" rel="noopener">DajerDesign.pl</a></span></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,174 @@
+{{ 'veris-theme.css' | asset_url | stylesheet_tag }}
+
+<section class="vp-section vp-hero" id="VerisHero-{{ section.id }}" aria-label="{{ section.settings.aria_label | escape }}">
+  {% for block in section.blocks %}
+    <a
+      class="vp-hero__slide{% if forloop.first %} is-active{% endif %}"
+      href="{{ block.settings.slide_link | default: routes.all_products_collection_url }}"
+      {{ block.shopify_attributes }}
+      data-vp-slide="{{ forloop.index0 }}"
+      aria-hidden="{% if forloop.first %}false{% else %}true{% endif %}"
+    >
+      <span
+        class="vp-hero__media"
+        style="--vp-image: url('{% if block.settings.image != blank %}{{ block.settings.image | image_url: width: 2200 }}{% else %}{{ 'hero-branding.jpg' | asset_url }}{% endif %}')"
+        aria-hidden="true"
+      ></span>
+      <span class="vp-container vp-hero__content">
+        <span class="vp-hero__copy">
+          {% if block.settings.eyebrow != blank %}
+            <span class="vp-eyebrow">{{ block.settings.eyebrow }}</span>
+          {% endif %}
+          <h1>{{ block.settings.title }}</h1>
+          {% if block.settings.copy != blank %}
+            <p>{{ block.settings.copy }}</p>
+          {% endif %}
+          <span class="vp-hero__actions">
+            {% if block.settings.primary_label != blank %}
+              <span class="vp-button vp-button--amber">{{ block.settings.primary_label }}</span>
+            {% endif %}
+            {% if block.settings.secondary_label != blank %}
+              <span class="vp-button vp-button--light">{{ block.settings.secondary_label }}</span>
+            {% endif %}
+          </span>
+        </span>
+      </span>
+    </a>
+  {% endfor %}
+
+  {% if section.blocks.size > 1 %}
+    <div class="vp-hero__dots" role="tablist" aria-label="Slajdy bannera">
+      {% for block in section.blocks %}
+        <button
+          type="button"
+          class="{% if forloop.first %}is-active{% endif %}"
+          aria-label="Pokaż slajd {{ forloop.index }}"
+          aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"
+          data-vp-dot="{{ forloop.index0 }}"
+        ></button>
+      {% endfor %}
+    </div>
+  {% endif %}
+</section>
+
+<script>
+  (() => {
+    const root = document.getElementById("VerisHero-{{ section.id }}");
+    if (!root) return;
+    const slides = [...root.querySelectorAll("[data-vp-slide]")];
+    const dots = [...root.querySelectorAll("[data-vp-dot]")];
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let active = 0;
+    let timer = null;
+
+    const setSlide = (index) => {
+      active = (index + slides.length) % slides.length;
+      slides.forEach((slide, slideIndex) => {
+        const selected = slideIndex === active;
+        slide.classList.toggle("is-active", selected);
+        slide.setAttribute("aria-hidden", selected ? "false" : "true");
+      });
+      dots.forEach((dot, dotIndex) => {
+        const selected = dotIndex === active;
+        dot.classList.toggle("is-active", selected);
+        dot.setAttribute("aria-selected", selected ? "true" : "false");
+      });
+    };
+
+    const stop = () => {
+      if (timer) window.clearInterval(timer);
+      timer = null;
+    };
+    const start = () => {
+      stop();
+      if (reducedMotion || slides.length < 2 || !{{ section.settings.autoplay | json }}) return;
+      timer = window.setInterval(() => setSlide(active + 1), {{ section.settings.interval | times: 1000 }});
+    };
+
+    dots.forEach((dot) => dot.addEventListener("click", (event) => {
+      event.preventDefault();
+      setSlide(Number(dot.dataset.vpDot));
+      start();
+    }));
+    root.addEventListener("mouseenter", stop);
+    root.addEventListener("mouseleave", start);
+    root.addEventListener("focusin", stop);
+    root.addEventListener("focusout", start);
+    start();
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Veris hero carousel",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "aria_label",
+      "label": "Etykieta dostępności",
+      "default": "Veris Print - wyróżnione oferty"
+    },
+    {
+      "type": "checkbox",
+      "id": "autoplay",
+      "label": "Automatycznie rotuj slajdy",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "interval",
+      "label": "Czas slajdu",
+      "min": 4,
+      "max": 10,
+      "step": 1,
+      "unit": "s",
+      "default": 6
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Slajd",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Zdjęcie tła" },
+        { "type": "url", "id": "slide_link", "label": "Link slajdu" },
+        { "type": "text", "id": "eyebrow", "label": "Etykieta", "default": "Veris Print / nadruk DTF" },
+        { "type": "text", "id": "title", "label": "Nagłówek", "default": "Odzież z nadrukiem DTF" },
+        { "type": "textarea", "id": "copy", "label": "Opis", "default": "Skonfiguruj produkt, dodaj plik i złóż zamówienie lub zapytanie o wycenę." },
+        { "type": "text", "id": "primary_label", "label": "Tekst głównego CTA", "default": "Przejdź do sklepu" },
+        { "type": "text", "id": "secondary_label", "label": "Tekst drugiego CTA", "default": "Skonfiguruj produkt" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Veris hero carousel",
+      "blocks": [
+        { "type": "slide" },
+        {
+          "type": "slide",
+          "settings": {
+            "eyebrow": "Firmy i większe nakłady",
+            "title": "Odzież firmowa bez zgadywania ceny",
+            "copy": "Koszulki, polary, bluzy, czapki i fartuchy kuchenne można wysłać do wyceny B2B.",
+            "primary_label": "Oferta dla firm",
+            "secondary_label": "Zobacz produkty"
+          }
+        },
+        {
+          "type": "slide",
+          "settings": {
+            "eyebrow": "Dostawa i płatności",
+            "title": "Sklep gotowy pod wygodny checkout",
+            "copy": "Paczkomaty InPost, kurierzy, płatności online i darmowa dostawa od 1000 zł.",
+            "primary_label": "Przejdź do checkoutu",
+            "secondary_label": "Jak przygotować plik"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

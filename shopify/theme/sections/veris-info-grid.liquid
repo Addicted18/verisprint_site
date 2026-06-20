@@ -1,0 +1,60 @@
+{{ 'veris-theme.css' | asset_url | stylesheet_tag }}
+
+<section class="vp-section vp-info-band" id="VerisInfo-{{ section.id }}">
+  <div class="vp-container">
+    <div class="vp-info-head">
+      <div>
+        {% if section.settings.eyebrow != blank %}
+          <p class="vp-eyebrow">{{ section.settings.eyebrow }}</p>
+        {% endif %}
+        <h2>{{ section.settings.heading }}</h2>
+      </div>
+      {% if section.settings.copy != blank %}
+        <p>{{ section.settings.copy }}</p>
+      {% endif %}
+    </div>
+
+    <div class="vp-info-grid">
+      {% for block in section.blocks %}
+        <article class="vp-info-card" {{ block.shopify_attributes }}>
+          <p class="vp-eyebrow">{{ block.settings.number }}</p>
+          <h3>{{ block.settings.title }}</h3>
+          <p>{{ block.settings.copy }}</p>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Veris blok informacyjny",
+  "tag": "section",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Etykieta", "default": "Proces i zaufanie" },
+    { "type": "text", "id": "heading", "label": "Nagłówek", "default": "Od pliku do gotowego nadruku" },
+    { "type": "textarea", "id": "copy", "label": "Opis", "default": "Krótko wyjaśnij technologię, zasady wyceny, dostawę albo obsługę firm." }
+  ],
+  "blocks": [
+    {
+      "type": "info",
+      "name": "Informacja",
+      "settings": [
+        { "type": "text", "id": "number", "label": "Numer / etykieta", "default": "01" },
+        { "type": "text", "id": "title", "label": "Tytuł", "default": "Plik przy produkcie" },
+        { "type": "textarea", "id": "copy", "label": "Opis", "default": "Klient dodaje grafikę, miejsce nadruku i uwagi bezpośrednio na stronie produktu." }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Veris blok informacyjny",
+      "blocks": [
+        { "type": "info", "settings": { "number": "01", "title": "DTF w pełnym kolorze", "copy": "Nadruk DTF pozwala realizować krótkie serie, personalizację i projekty z detalami." } },
+        { "type": "info", "settings": { "number": "02", "title": "Wycena B2B", "copy": "Większy nakład, plik lub uwagi mogą przejść do wyceny przed płatnością." } },
+        { "type": "info", "settings": { "number": "03", "title": "Dostawa bez pobrania", "copy": "Paczkomaty InPost, kurier InPost, DHL i DPD; darmowa dostawa od 1000 zł." } }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DTF i przygotowanie plików - Veris Print</title>
+  <meta name="description" content="Opis technologii DTF, przykładowe realizacje i wymagania plików do nadruku Veris Print.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <span><strong data-service-status>Sprawdzanie katalogu...</strong></span>
+      <span>Pliki: PNG, JPG, PDF, SVG, AI lub EPS</span>
+      <span>Wycena przed płatnością dla niestandardowych nadruków</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="logo" href="index.html" aria-label="Veris Print - strona główna">
+        <img src="assets/verisprint-logo.png" alt="Veris Print">
+      </a>
+      <nav class="main-nav" aria-label="Nawigacja główna">
+        <a href="index.html#produkty">Sklep</a>
+        <a href="index.html#jak-dziala">Jak zamówić</a>
+        <a href="informacje.html#dla-firm">Dla firm</a>
+        <a href="informacje.html#kontakt">Kontakt</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-link" href="checkout.html">Do kasy</a>
+        <button class="icon-btn" type="button" aria-label="Otwórz koszyk" data-cart-open>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.2 6h15l-1.7 9.3a2 2 0 0 1-2 1.7H9.1a2 2 0 0 1-2-1.6L5.2 3H2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container content-hero">
+        <div>
+          <p class="eyebrow">Technologia nadruku</p>
+          <h1>DTF w Veris Print</h1>
+          <p>DTF pozwala przenieść pełnokolorową grafikę na odzież bez ograniczania projektu do kilku kolorów. Sprawdza się przy krótkich seriach, personalizacji i zamówieniach firmowych.</p>
+        </div>
+        <a class="btn btn--dark" href="produkt.html?product=basic-129">Skonfiguruj koszulkę</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container process-grid">
+        <article class="process-step"><span>01</span><h3>Plik</h3><p>Klient dodaje grafikę przy produkcie i opisuje miejsce nadruku.</p></article>
+        <article class="process-step"><span>02</span><h3>Weryfikacja</h3><p>Przed produkcją sprawdzamy rozdzielczość, tło, kontrast i skalę projektu.</p></article>
+        <article class="process-step"><span>03</span><h3>Nadruk</h3><p>Projekt trafia na folię transferową, a następnie na wybrany produkt.</p></article>
+        <article class="process-step"><span>04</span><h3>Wysyłka</h3><p>Gotowe zamówienie można wysłać Paczkomatem, kurierem InPost, DHL lub DPD.</p></article>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Przykładowe realizacje</p>
+            <h2>Produkty przygotowane pod różne serie</h2>
+          </div>
+          <p>Zdjęcia i mockupy można później zastąpić realnymi realizacjami z produkcji.</p>
+        </div>
+        <div class="realization-grid">
+          <article class="realization-card"><img src="assets/adult-shirts.jpg" alt="Koszulki z nadrukiem"><h3>Koszulki eventowe</h3><p>Krótkie serie, merch i odzież zespołowa.</p></article>
+          <article class="realization-card"><img src="assets/hero-branding.jpg" alt="Bluza z nadrukiem"><h3>Bluzy firmowe</h3><p>Większe pole nadruku i wycena przed płatnością.</p></article>
+          <article class="realization-card"><img src="assets/cotton-bag.jpg" alt="Torby z nadrukiem"><h3>Akcesoria promocyjne</h3><p>Torby, czapki i nośniki marki do kampanii.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container content-grid">
+        <article class="policy-block policy-block--lead">
+          <p class="eyebrow">Przygotowanie pliku</p>
+          <h2>Jak wysłać grafikę do nadruku</h2>
+          <p>Najlepszy efekt daje grafika przygotowana w skali docelowej, bez przypadkowego tła i z czytelnymi detalami. Przy logotypach najlepiej przesłać plik wektorowy.</p>
+        </article>
+        <article class="policy-block">
+          <h3>Minimalne wymagania</h3>
+          <ul class="check-list">
+            <li>formaty: PNG, JPG, PDF, SVG, AI lub EPS,</li>
+            <li>bitmapy minimum 300 DPI w rozmiarze nadruku,</li>
+            <li>przezroczyste tło, jeśli nadruk ma być bez ramki,</li>
+            <li>teksty zamienione na krzywe w plikach wektorowych,</li>
+            <li>kolory i skalę potwierdzamy przed produkcją przy nietypowych zleceniach.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <img src="assets/verisprint-logo-white.png" alt="Veris Print">
+        <p>Opis technologii DTF i wymagań plików dla Veris Print.</p>
+      </div>
+      <div class="footer-col"><h3>Sklep</h3><a href="index.html#produkty">Produkty</a><a href="produkt.html?product=basic-129">Konfigurator</a><a href="checkout.html">Do kasy</a></div>
+      <div class="footer-col"><h3>Informacje</h3><a href="informacje.html#o-nas">O nas</a><a href="informacje.html#dla-firm">Dla firm</a><a href="informacje.html#kontakt">Kontakt</a></div>
+      <div class="footer-col"><h3>Pomoc</h3><a href="informacje.html#zwroty">Zwroty i reklamacje</a><a href="informacje.html#regulamin">Regulamin</a><a href="informacje.html#prywatnosc">RODO</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Veris Print</span><span>DTF i pliki</span><span>Strona stworzona przez <a href="https://dajerdesign.pl/" target="_blank" rel="noopener">Dajer Design</a></span></div>
+  </footer>
+</body>
+</html>

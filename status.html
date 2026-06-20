@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Status zamówienia - Veris Print</title>
+  <meta name="description" content="Publiczny status zamówienia Veris Print po numerze zamówienia.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <span><strong>Status zamówienia</strong></span>
+      <span>Publiczny podgląd podstawowych informacji</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="logo" href="index.html" aria-label="Veris Print - strona główna"><img src="assets/verisprint-logo.png" alt="Veris Print"></a>
+      <nav class="main-nav" aria-label="Nawigacja główna"><a href="index.html#produkty">Sklep</a><a href="checkout.html">Do kasy</a><a href="index.html#kontakt">Kontakt</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero">
+      <div class="container checkout-hero">
+        <div>
+          <p class="eyebrow">Status</p>
+          <h1>Sprawdź zamówienie</h1>
+          <p>Wpisz numer zamówienia, np. `VP-2026-ABC123`, aby zobaczyć aktualny status i komentarz obsługi.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container status-layout">
+        <form class="status-search" id="statusForm">
+          <div class="field">
+            <label for="orderNumber">Numer zamówienia</label>
+            <input id="orderNumber" type="text" required placeholder="VP-2026-ABC123">
+          </div>
+          <button class="btn btn--dark" type="submit">Sprawdź status</button>
+        </form>
+        <div id="statusResult" class="status-result"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 Veris Print</span><span>Status API</span><span>Strona stworzona przez <a href="https://dajerdesign.pl/" target="_blank" rel="noopener">Dajer Design</a></span></div></footer>
+  <script src="status.js"></script>
+</body>
+</html>

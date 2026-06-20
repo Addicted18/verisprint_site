@@ -1,0 +1,394 @@
+[
+  {
+    "id": "basic-129",
+    "name": "Koszulka Malfini Basic 129",
+    "category": "Koszulki",
+    "image": "assets/mockup-basic.svg",
+    "badge": "Bestseller",
+    "short": "Klasyczna koszulka unisex pod nadruk DTF.",
+    "meta": "Unisex / 160 g / XS-XXL / nadruk DTF",
+    "description": "Bawełniana koszulka do zamówień firmowych, eventowych i pojedynczych projektów. Dobra baza pod trwały nadruk DTF z pełnym kolorem.",
+    "weight": "160 g/m2",
+    "composition": "100% bawełna single jersey",
+    "care": "Prać na lewej stronie do 40°C, nie prasować bezpośrednio po nadruku.",
+    "colors": [
+      { "name": "czarny", "label": "Czarny", "hex": "#182533", "logo": "white" },
+      { "name": "biały", "label": "Biały", "hex": "#f7f5ef", "logo": "dark" },
+      { "name": "czerwony", "label": "Czerwony", "hex": "#c84b4f", "logo": "white" },
+      { "name": "granatowy", "label": "Granatowy", "hex": "#173d61", "logo": "white" },
+      { "name": "oliwkowy", "label": "Oliwkowy", "hex": "#647253", "logo": "white" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "sizeTable": [
+      { "size": "XS", "width": "47 cm", "height": "64 cm" },
+      { "size": "S", "width": "50 cm", "height": "68 cm" },
+      { "size": "M", "width": "53 cm", "height": "72 cm" },
+      { "size": "L", "width": "56 cm", "height": "74 cm" },
+      { "size": "XL", "width": "59 cm", "height": "76 cm" },
+      { "size": "XXL", "width": "62 cm", "height": "78 cm" }
+    ],
+    "printAreas": [
+      { "id": "front", "label": "Przód", "maxSize": "30 x 40 cm" },
+      { "id": "back", "label": "Tył", "maxSize": "30 x 40 cm" },
+      { "id": "heart", "label": "Serce", "maxSize": "10 x 10 cm" },
+      { "id": "sleeve", "label": "Rękaw", "maxSize": "8 x 12 cm" }
+    ],
+    "fileRequirements": ["PNG/PDF/SVG/AI/EPS", "minimum 300 DPI dla bitmap", "przezroczyste tło dla nadruków bez ramki"],
+    "tiers": [
+      { "min": 1, "price": 44 },
+      { "min": 10, "price": 42 },
+      { "min": 20, "price": 40 },
+      { "min": 50, "price": 38 }
+    ],
+    "quoteAt": 80
+  },
+  {
+    "id": "kids-138",
+    "name": "Koszulka dziecięca Basic 138",
+    "category": "Koszulki dziecięce",
+    "image": "assets/mockup-kids.svg",
+    "badge": "Kids",
+    "short": "Miękka koszulka dziecięca z miejscem na personalizację.",
+    "meta": "Dziecięca / 160 g / 110-158 cm",
+    "description": "Koszulka dziecięca do grup, klubów, szkół i prezentów. Sprawdza się przy małych seriach oraz większych kompletach.",
+    "weight": "160 g/m2",
+    "composition": "100% bawełna",
+    "care": "Prać na lewej stronie do 40°C.",
+    "colors": [
+      { "name": "koralowy", "label": "Koralowy", "hex": "#d8564a", "logo": "white" },
+      { "name": "żółty", "label": "Żółty", "hex": "#f2c94c", "logo": "dark" },
+      { "name": "błękitny", "label": "Błękitny", "hex": "#93bde1", "logo": "dark" },
+      { "name": "biały", "label": "Biały", "hex": "#f7f5ef", "logo": "dark" }
+    ],
+    "sizes": ["110", "122", "134", "146", "158"],
+    "sizeTable": [
+      { "size": "110", "width": "34 cm", "height": "46 cm" },
+      { "size": "122", "width": "36 cm", "height": "50 cm" },
+      { "size": "134", "width": "39 cm", "height": "54 cm" },
+      { "size": "146", "width": "42 cm", "height": "58 cm" },
+      { "size": "158", "width": "45 cm", "height": "62 cm" }
+    ],
+    "printAreas": [
+      { "id": "front", "label": "Przód", "maxSize": "24 x 30 cm" },
+      { "id": "back", "label": "Tył", "maxSize": "24 x 30 cm" },
+      { "id": "heart", "label": "Serce", "maxSize": "8 x 8 cm" }
+    ],
+    "fileRequirements": ["PNG/PDF/SVG/AI/EPS", "minimum 300 DPI dla bitmap", "czytelne detale przy mniejszym nadruku"],
+    "tiers": [
+      { "min": 1, "price": 39 },
+      { "min": 10, "price": 37 },
+      { "min": 20, "price": 36 },
+      { "min": 50, "price": 34 }
+    ],
+    "quoteAt": 80
+  },
+  {
+    "id": "ladies-150",
+    "name": "Koszulka damska Pure 150",
+    "category": "Koszulki damskie",
+    "image": "assets/mockup-ladies.svg",
+    "badge": "Damska",
+    "short": "Dopasowana koszulka damska pod personalizowany nadruk.",
+    "meta": "Damska / 150 g / XS-XXL / nadruk DTF",
+    "description": "Lekka koszulka damska do merchu, eventów i kolekcji firmowych. Krój jest bardziej dopasowany niż w modelu unisex, a nadruk DTF pozwala zachować pełny kolor projektu.",
+    "weight": "150 g/m2",
+    "composition": "100% bawełna ring spun",
+    "care": "Prać na lewej stronie do 40°C, nie suszyć mechanicznie.",
+    "colors": [
+      { "name": "biały", "label": "Biały", "hex": "#f7f5ef", "logo": "dark" },
+      { "name": "czarny", "label": "Czarny", "hex": "#182533", "logo": "white" },
+      { "name": "błękitny", "label": "Błękitny", "hex": "#9fc7df", "logo": "dark" },
+      { "name": "pudrowy", "label": "Pudrowy", "hex": "#d9a9a7", "logo": "dark" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "sizeTable": [
+      { "size": "XS", "width": "41 cm", "height": "61 cm" },
+      { "size": "S", "width": "44 cm", "height": "63 cm" },
+      { "size": "M", "width": "47 cm", "height": "65 cm" },
+      { "size": "L", "width": "50 cm", "height": "67 cm" },
+      { "size": "XL", "width": "53 cm", "height": "69 cm" },
+      { "size": "XXL", "width": "56 cm", "height": "71 cm" }
+    ],
+    "printAreas": [
+      { "id": "front", "label": "Przód", "maxSize": "28 x 36 cm" },
+      { "id": "back", "label": "Tył", "maxSize": "28 x 36 cm" },
+      { "id": "heart", "label": "Serce", "maxSize": "10 x 10 cm" },
+      { "id": "sleeve", "label": "Rękaw", "maxSize": "7 x 10 cm" }
+    ],
+    "fileRequirements": ["PNG/PDF/SVG/AI/EPS", "minimum 300 DPI dla bitmap", "wektory najlepsze dla małych logotypów"],
+    "tiers": [
+      { "min": 1, "price": 48 },
+      { "min": 10, "price": 45 },
+      { "min": 20, "price": 43 },
+      { "min": 50, "price": 40 }
+    ],
+    "quoteAt": 80
+  },
+  {
+    "id": "hoodie-premium",
+    "name": "Bluza premium z kapturem",
+    "category": "Bluzy z kapturem",
+    "image": "assets/mockup-hoodie.svg",
+    "badge": "Premium",
+    "short": "Ciepła bluza z dużym polem pod nadruk.",
+    "meta": "Premium / 320 g / XS-XXL",
+    "description": "Bluza do odzieży pracowniczej, merchu i ekip eventowych. Wycena zależy od nakładu oraz liczby miejsc nadruku.",
+    "weight": "320 g/m2",
+    "composition": "80% bawełna, 20% poliester",
+    "care": "Prać na lewej stronie do 30°C, suszyć naturalnie.",
+    "colors": [
+      { "name": "petrol", "label": "Petrol", "hex": "#285c67", "logo": "white" },
+      { "name": "grafit", "label": "Grafit", "hex": "#2b3238", "logo": "white" },
+      { "name": "granatowy", "label": "Granatowy", "hex": "#173d61", "logo": "white" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "sizeTable": [
+      { "size": "XS", "width": "50 cm", "height": "64 cm" },
+      { "size": "S", "width": "53 cm", "height": "67 cm" },
+      { "size": "M", "width": "56 cm", "height": "70 cm" },
+      { "size": "L", "width": "59 cm", "height": "73 cm" },
+      { "size": "XL", "width": "62 cm", "height": "76 cm" },
+      { "size": "XXL", "width": "65 cm", "height": "79 cm" }
+    ],
+    "printAreas": [
+      { "id": "front", "label": "Przód", "maxSize": "28 x 34 cm" },
+      { "id": "back", "label": "Tył", "maxSize": "30 x 38 cm" },
+      { "id": "heart", "label": "Serce", "maxSize": "10 x 10 cm" },
+      { "id": "sleeve", "label": "Rękaw", "maxSize": "8 x 12 cm" }
+    ],
+    "fileRequirements": ["PNG/PDF/SVG/AI/EPS", "większe pola nadruku wymagają weryfikacji", "unikać bardzo cienkich linii na dzianinie"],
+    "tiers": [
+      { "min": 1, "price": 129 },
+      { "min": 10, "price": 124 },
+      { "min": 20, "price": 119 },
+      { "min": 50, "price": 112 }
+    ],
+    "quoteAt": 40
+  },
+  {
+    "id": "crewneck-classic",
+    "name": "Bluza klasyczna bez kaptura",
+    "category": "Bluzy bez kaptura",
+    "image": "assets/mockup-crewneck.svg",
+    "badge": "Classic",
+    "short": "Gładka bluza firmowa bez kaptura z dużym polem nadruku.",
+    "meta": "Crewneck / 280 g / XS-XXL",
+    "description": "Bluza bez kaptura dla zespołów, klubów i marek odzieżowych. Prosty krój dobrze sprawdza się z nadrukiem na piersi, plecach lub rękawie.",
+    "weight": "280 g/m2",
+    "composition": "80% bawełna, 20% poliester",
+    "care": "Prać na lewej stronie do 30°C, nie prasować nadruku.",
+    "colors": [
+      { "name": "czarny", "label": "Czarny", "hex": "#182533", "logo": "white" },
+      { "name": "grafit", "label": "Grafit", "hex": "#2b3238", "logo": "white" },
+      { "name": "granatowy", "label": "Granatowy", "hex": "#173d61", "logo": "white" },
+      { "name": "szary", "label": "Szary melanż", "hex": "#a7adb0", "logo": "dark" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "sizeTable": [
+      { "size": "XS", "width": "49 cm", "height": "64 cm" },
+      { "size": "S", "width": "52 cm", "height": "67 cm" },
+      { "size": "M", "width": "55 cm", "height": "70 cm" },
+      { "size": "L", "width": "58 cm", "height": "73 cm" },
+      { "size": "XL", "width": "61 cm", "height": "76 cm" },
+      { "size": "XXL", "width": "64 cm", "height": "79 cm" }
+    ],
+    "printAreas": [
+      { "id": "front", "label": "Przód", "maxSize": "28 x 34 cm" },
+      { "id": "back", "label": "Tył", "maxSize": "30 x 38 cm" },
+      { "id": "heart", "label": "Serce", "maxSize": "10 x 10 cm" },
+      { "id": "sleeve", "label": "Rękaw", "maxSize": "8 x 12 cm" }
+    ],
+    "fileRequirements": ["PNG/PDF/SVG/AI/EPS", "zalecany kontrast projektu do koloru bluzy", "cienkie linie wymagają weryfikacji"],
+    "tiers": [
+      { "min": 1, "price": 109 },
+      { "min": 10, "price": 104 },
+      { "min": 20, "price": 99 },
+      { "min": 50, "price": 94 }
+    ],
+    "quoteAt": 50
+  },
+  {
+    "id": "fleece-501",
+    "name": "Polar roboczy 501",
+    "category": "Polary",
+    "image": "assets/mockup-fleece.svg",
+    "badge": "Workwear",
+    "short": "Ciepły polar dla ekip terenowych i obsługi.",
+    "meta": "Polar / 280 g / XS-XXL",
+    "description": "Polar firmowy pod znakowanie DTF, szczególnie dla gastronomii, serwisu, logistyki i eventów. Przy większych seriach rekomendowana jest wycena przed płatnością.",
+    "weight": "280 g/m2",
+    "composition": "100% poliester fleece",
+    "care": "Prać do 30°C, nie wybielać, suszyć naturalnie.",
+    "colors": [
+      { "name": "czarny", "label": "Czarny", "hex": "#182533", "logo": "white" },
+      { "name": "granatowy", "label": "Granatowy", "hex": "#173d61", "logo": "white" },
+      { "name": "grafit", "label": "Grafit", "hex": "#2b3238", "logo": "white" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "sizeTable": [
+      { "size": "XS", "width": "50 cm", "height": "65 cm" },
+      { "size": "S", "width": "53 cm", "height": "68 cm" },
+      { "size": "M", "width": "56 cm", "height": "71 cm" },
+      { "size": "L", "width": "59 cm", "height": "74 cm" },
+      { "size": "XL", "width": "62 cm", "height": "77 cm" },
+      { "size": "XXL", "width": "65 cm", "height": "80 cm" }
+    ],
+    "printAreas": [
+      { "id": "heart", "label": "Serce", "maxSize": "10 x 10 cm" },
+      { "id": "front", "label": "Przód", "maxSize": "22 x 28 cm" },
+      { "id": "back", "label": "Tył", "maxSize": "28 x 34 cm" },
+      { "id": "sleeve", "label": "Rękaw", "maxSize": "8 x 12 cm" }
+    ],
+    "fileRequirements": ["PNG/PDF/SVG/AI/EPS", "na polarach najlepiej działają większe elementy", "projekt wymaga potwierdzenia przed produkcją"],
+    "tiers": [
+      { "min": 1, "price": 116 },
+      { "min": 10, "price": 110 },
+      { "min": 20, "price": 104 },
+      { "min": 50, "price": 98 }
+    ],
+    "quoteAt": 40
+  },
+  {
+    "id": "cap-classic",
+    "name": "Czapka classic",
+    "category": "Czapki",
+    "image": "assets/mockup-cap.svg",
+    "badge": "Akcesoria",
+    "short": "Czapka z małym nadrukiem lub znakiem firmowym.",
+    "meta": "One size / panel przedni / DTF",
+    "description": "Czapka reklamowa do kompletów firmowych, eventów i krótkich serii. Najlepszy efekt daje prosty logotyp lub kompaktowa grafika.",
+    "weight": "Bawełna twill",
+    "composition": "100% bawełna, regulowane zapięcie",
+    "care": "Czyścić miejscowo, nie prać mechanicznie.",
+    "colors": [
+      { "name": "czarny", "label": "Czarny", "hex": "#182533", "logo": "white" },
+      { "name": "biały", "label": "Biały", "hex": "#f7f5ef", "logo": "dark" },
+      { "name": "granatowy", "label": "Granatowy", "hex": "#173d61", "logo": "white" },
+      { "name": "beżowy", "label": "Beżowy", "hex": "#c8b38d", "logo": "dark" }
+    ],
+    "sizes": ["Uniwersalny"],
+    "sizeTable": [
+      { "size": "Uniwersalny", "width": "regulowane", "height": "panel 16 cm" }
+    ],
+    "printAreas": [
+      { "id": "front", "label": "Panel przedni", "maxSize": "10 x 6 cm" },
+      { "id": "side", "label": "Bok", "maxSize": "6 x 4 cm" }
+    ],
+    "fileRequirements": ["PNG/PDF/SVG/AI/EPS", "zalecany prosty znak bez drobnego tekstu", "wektor najlepszy dla logotypu"],
+    "tiers": [
+      { "min": 1, "price": 36 },
+      { "min": 25, "price": 32 },
+      { "min": 50, "price": 29 },
+      { "min": 100, "price": 26 }
+    ],
+    "quoteAt": 100
+  },
+  {
+    "id": "polo-firmowe",
+    "name": "Koszulka polo firmowa",
+    "category": "Polo",
+    "image": "assets/mockup-polo.svg",
+    "badge": "B2B",
+    "short": "Elegantsza baza pod znakowanie firmowe.",
+    "meta": "Polo / 200 g / XS-XXL",
+    "description": "Polo do obsługi klienta, targów i zespołów sprzedażowych. Wygląda dobrze z małym nadrukiem lub oznaczeniem na piersi.",
+    "weight": "200 g/m2",
+    "composition": "65% bawełna, 35% poliester",
+    "care": "Prać na lewej stronie do 40°C.",
+    "colors": [
+      { "name": "ecru", "label": "Ecru", "hex": "#e7e2d7", "logo": "dark" },
+      { "name": "biały", "label": "Biały", "hex": "#f7f5ef", "logo": "dark" },
+      { "name": "granatowy", "label": "Granatowy", "hex": "#173d61", "logo": "white" },
+      { "name": "błękitny", "label": "Błękitny", "hex": "#9fc7df", "logo": "dark" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "sizeTable": [
+      { "size": "XS", "width": "47 cm", "height": "66 cm" },
+      { "size": "S", "width": "50 cm", "height": "69 cm" },
+      { "size": "M", "width": "53 cm", "height": "72 cm" },
+      { "size": "L", "width": "56 cm", "height": "75 cm" },
+      { "size": "XL", "width": "59 cm", "height": "78 cm" },
+      { "size": "XXL", "width": "62 cm", "height": "81 cm" }
+    ],
+    "printAreas": [
+      { "id": "heart", "label": "Serce", "maxSize": "10 x 10 cm" },
+      { "id": "front", "label": "Przód", "maxSize": "24 x 30 cm" },
+      { "id": "sleeve", "label": "Rękaw", "maxSize": "8 x 12 cm" }
+    ],
+    "fileRequirements": ["PNG/PDF/SVG/AI/EPS", "rekomendowany mały znak firmowy", "wektory najlepsze dla logotypów"],
+    "tiers": [
+      { "min": 1, "price": 72 },
+      { "min": 10, "price": 69 },
+      { "min": 20, "price": 66 },
+      { "min": 50, "price": 64 }
+    ],
+    "quoteAt": 60
+  },
+  {
+    "id": "apron-gastro",
+    "name": "Fartuch kuchenny",
+    "category": "Fartuchy kuchenne",
+    "image": "assets/mockup-apron.svg",
+    "badge": "Gastro",
+    "short": "Fartuch dla gastronomii i usług.",
+    "meta": "Regulowany / kieszeń / DTF",
+    "description": "Praktyczny fartuch z miejscem na znakowanie restauracji, kawiarni i pracowni usługowych.",
+    "weight": "240 g/m2",
+    "composition": "65% poliester, 35% bawełna",
+    "care": "Prać do 40°C, nie wybielać.",
+    "colors": [
+      { "name": "bordowy", "label": "Bordowy", "hex": "#663243", "logo": "white" },
+      { "name": "czarny", "label": "Czarny", "hex": "#182533", "logo": "white" },
+      { "name": "granatowy", "label": "Granatowy", "hex": "#173d61", "logo": "white" }
+    ],
+    "sizes": ["Uniwersalny"],
+    "sizeTable": [
+      { "size": "Uniwersalny", "width": "72 cm", "height": "86 cm" }
+    ],
+    "printAreas": [
+      { "id": "front", "label": "Przód", "maxSize": "26 x 32 cm" },
+      { "id": "heart", "label": "Góra fartucha", "maxSize": "12 x 12 cm" }
+    ],
+    "fileRequirements": ["PNG/PDF/SVG/AI/EPS", "kontrastowy projekt dla ciemnych tkanin", "wektory najlepsze dla logotypów gastronomii"],
+    "tiers": [
+      { "min": 1, "price": 59 },
+      { "min": 10, "price": 55 },
+      { "min": 20, "price": 52 },
+      { "min": 50, "price": 49 }
+    ],
+    "quoteAt": 60
+  },
+  {
+    "id": "cotton-bag",
+    "name": "Torba bawełniana",
+    "category": "Torby",
+    "image": "assets/mockup-bag.svg",
+    "badge": "Promo",
+    "short": "Lekki nośnik marki na eventy i sprzedaż.",
+    "meta": "Bawełna / nadruk jednostronny",
+    "description": "Torba promocyjna do większych nakładów, pakietów powitalnych i sprzedaży detalicznej.",
+    "weight": "140 g/m2",
+    "composition": "100% bawełna",
+    "care": "Prać ręcznie lub delikatnie do 30°C.",
+    "colors": [
+      { "name": "naturalny", "label": "Naturalny", "hex": "#e6d8c1", "logo": "dark" },
+      { "name": "czarny", "label": "Czarny", "hex": "#182533", "logo": "white" }
+    ],
+    "sizes": ["38 x 42 cm"],
+    "sizeTable": [
+      { "size": "38 x 42 cm", "width": "38 cm", "height": "42 cm" }
+    ],
+    "printAreas": [
+      { "id": "front", "label": "Przód", "maxSize": "28 x 32 cm" },
+      { "id": "back", "label": "Tył", "maxSize": "28 x 32 cm" }
+    ],
+    "fileRequirements": ["PNG/PDF/SVG/AI/EPS", "pełny kolor lub prosty znak firmowy", "unikać małych napisów poniżej 6 pt"],
+    "tiers": [
+      { "min": 1, "price": 18 },
+      { "min": 25, "price": 16 },
+      { "min": 50, "price": 14 },
+      { "min": 100, "price": 13 }
+    ],
+    "quoteAt": 100
+  }
+]
